@@ -1,0 +1,9 @@
+TwoBand Shared Spectral Height Library (`no-big-claims/twoband`)
+Copyright 2026 Guillaume (GitHub: ijointables / org: no-big-claims)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+External Lean dependency (`OAI/`):
+  Fetched separately by `scripts/setup.sh` from https://github.com/openai/math at pinned commit
+  `25d68c071b4859f800ddbe07a3d51f37830104d2` (OpenAI Math, Lean 4.34.1). Not vendored in this repository; retains its
+  original upstream license and attribution.

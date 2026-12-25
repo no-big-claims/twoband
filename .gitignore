@@ -1,0 +1,6 @@
+.lake/
+.oai-math/
+OAI
+*.olean
+*.ilean
+*.c
